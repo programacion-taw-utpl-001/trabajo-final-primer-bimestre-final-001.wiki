@@ -38,3 +38,6 @@ Para la última gráfica realizada extraemos los datos sólo de puestos de salud
 
 ![https://scontent.fgye1-1.fna.fbcdn.net/v/t34.0-12/24172413_1764529140248321_962986389_n.png?oh=677aa43f1d4bd82f71535cfde8ddb5e3&oe=5A232C50](https://scontent.fgye1-1.fna.fbcdn.net/v/t34.0-12/24172413_1764529140248321_962986389_n.png?oh=677aa43f1d4bd82f71535cfde8ddb5e3&oe=5A232C50)
 
+* Centros de Salud en 5 Provincias determinadas.
+
+![https://scontent.floh1-1.fna.fbcdn.net/v/t34.0-12/24726554_1692363590814209_1779864777_n.png?oh=59de6346c4e283ce66e52d37661d673f&oe=5A28EA57](https://scontent.floh1-1.fna.fbcdn.net/v/t34.0-12/24726554_1692363590814209_1779864777_n.png?oh=59de6346c4e283ce66e52d37661d673f&oe=5A28EA57)
